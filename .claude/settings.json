@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(git -C \"d:\\\\Layihə və fayllar\\\\extions\\\\Dinamic\" status)",
+      "PowerShell(git -C \"d:\\\\Layihə və fayllar\\\\extions\\\\Dinamic\" rev-parse --show-toplevel)",
+      "PowerShell(\\(Get-Content \"d:\\\\Layihə və fayllar\\\\extions\\\\content.js\" -TotalCount 50\\); \"---\"; \\(Get-Content \"d:\\\\Layihə və fayllar\\\\extions\\\\content.js\" | Measure-Object -Line\\).Lines)",
+      "PowerShell(node --check \"d:\\\\Layihə və fayllar\\\\extions\\\\Dinamic\\\\island.js\")",
+      "PowerShell(node --check \"d:\\\\Layihə və fayllar\\\\extions\\\\Dinamic\\\\background.js\")",
+      "PowerShell(node -e \"JSON.parse\\(require\\('fs'\\).readFileSync\\('d:/Layihə və fayllar/extions/Dinamic/manifest.json','utf8'\\)\\); console.log\\('manifest OK'\\)\")",
+      "PowerShell($paths = @\\(\"C:\\\\Program Files\\\\Google\\\\Chrome\\\\Application\\\\chrome.exe\", \"C:\\\\Program Files \\(x86\\)\\\\Google\\\\Chrome\\\\Application\\\\chrome.exe\", \"$env:LOCALAPPDATA\\\\Google\\\\Chrome\\\\Application\\\\chrome.exe\"\\); foreach \\($p in $paths\\) { if \\(Test-Path $p\\) { Write-Output \"FOUND: $p\" } }; node --version; npm --version)",
+      "PowerShell(node \"C:\\\\Users\\\\Nurlan\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\s\\\\879596121131\\\\scratchpad\\\\ext-test\\\\test.js\")",
+      "PowerShell(node \"C:\\\\Users\\\\Nurlan\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\s\\\\879596121131\\\\scratchpad\\\\ext-test\\\\test2.js\")"
+    ]
+  }
+}

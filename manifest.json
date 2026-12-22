@@ -1,0 +1,47 @@
+{
+    "manifest_version": 3,
+    "name": "DynaDock",
+    "version": "1.0",
+    "description": "DynaDock — Dynamic Island for Your Browser. Clipboard history, file dock and YouTube/Spotify music controls in one pill.",
+    "permissions": [
+        "storage",
+        "tabs",
+        "scripting",
+        "clipboardRead",
+        "clipboardWrite",
+        "unlimitedStorage"
+    ],
+    "host_permissions": [
+        "<all_urls>"
+    ],
+    "background": {
+        "service_worker": "background.js"
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "<all_urls>"
+            ],
+            "js": [
+                "island.js"
+            ],
+            "run_at": "document_idle",
+            "all_frames": false
+        }
+    ],
+    "icons": {
+        "16": "icons/icon16.png",
+        "32": "icons/icon32.png",
+        "48": "icons/icon48.png",
+        "128": "icons/icon128.png"
+    },
+    "action": {
+        "default_title": "DynaDock",
+        "default_icon": {
+            "16": "icons/icon16.png",
+            "32": "icons/icon32.png",
+            "48": "icons/icon48.png",
+            "128": "icons/icon128.png"
+        }
+    }
+}

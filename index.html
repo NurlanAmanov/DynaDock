@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DynaDock — Dynamic Island for Your Browser</title>
+<meta name="description" content="DynaDock — clipboard history, file dock and YouTube/Spotify music controls in one hover-activated pill.">
+<style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: -apple-system, 'Segoe UI', Roboto, sans-serif; }
+    body {
+        min-height: 100vh;
+        background: radial-gradient(1200px 600px at 50% -100px, #1e2b3a 0%, #0c0c12 55%) #0c0c12;
+        color: #f2f2f4;
+        display: flex; flex-direction: column; align-items: center;
+        padding: 56px 20px 40px;
+    }
+    .pill {
+        display: inline-flex; align-items: center; gap: 10px;
+        background: rgba(16,16,22,.6);
+        border: 1px solid rgba(255,255,255,.16);
+        backdrop-filter: blur(20px);
+        border-radius: 26px; padding: 10px 22px;
+        box-shadow: 0 8px 32px rgba(0,0,0,.45);
+        font-size: 14px; color: #cfcfd6;
+    }
+    .dot { width: 10px; height: 10px; border-radius: 50%; background: #34d399; animation: pulse 1.6s infinite; }
+    @keyframes pulse { 50% { opacity: .35; } }
+    h1 { font-size: 44px; margin: 26px 0 10px; letter-spacing: -1px; }
+    h1 span { background: linear-gradient(90deg, #34d399, #38bdf8, #a78bfa); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .sub { color: #9b9ba4; font-size: 16px; max-width: 520px; text-align: center; line-height: 1.6; }
+
+    .grid {
+        display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+        gap: 14px; max-width: 980px; width: 100%; margin: 44px 0;
+    }
+    .card {
+        background: rgba(255,255,255,.05);
+        border: 1px solid rgba(255,255,255,.09);
+        border-radius: 18px; padding: 22px 20px;
+    }
+    .card .ic { font-size: 26px; }
+    .card h3 { font-size: 15px; margin: 10px 0 6px; }
+    .card p { font-size: 12.5px; color: #9b9ba4; line-height: 1.6; }
+
+    .install {
+        background: rgba(255,255,255,.05);
+        border: 1px solid rgba(255,255,255,.09);
+        border-radius: 18px; padding: 24px 28px; max-width: 560px; width: 100%;
+    }
+    .install h2 { font-size: 16px; margin-bottom: 14px; }
+    .install ol { padding-left: 20px; }
+    .install li { font-size: 13.5px; color: #c8c8d0; line-height: 2; }
+    .install code { background: rgba(255,255,255,.1); border-radius: 6px; padding: 2px 8px; font-size: 12px; }
+
+    footer { margin-top: 40px; font-size: 12px; color: #6e6e76; }
+</style>
+</head>
+<body>
+
+    <div class="pill"><span class="dot"></span> ♪ Now playing — DynaDock</div>
+
+    <h1>Dyna<span>Dock</span></h1>
+    <p class="sub">Dynamic Island for your browser — a glassy pill at the top of every page
+       with your music, clipboard history and files one hover away.</p>
+
+    <div class="grid">
+        <div class="card">
+            <div class="ic">🎵</div>
+            <h3>Music Controls</h3>
+            <p>Control YouTube, YouTube Music, Spotify and SoundCloud from any tab — play, pause, skip, with cover art and track info.</p>
+        </div>
+        <div class="card">
+            <div class="ic">📋</div>
+            <h3>Clipboard History</h3>
+            <p>Copied text is saved automatically. Grab screenshots and images from the clipboard, copy anything back with one click.</p>
+        </div>
+        <div class="card">
+            <div class="ic">📁</div>
+            <h3>File Dock</h3>
+            <p>Drag &amp; drop files onto the island and re-download them later from any tab. Images copy straight back to the clipboard.</p>
+        </div>
+        <div class="card">
+            <div class="ic">⚙️</div>
+            <h3>Fully Customizable</h3>
+            <p>Size, transparency, blur, accent &amp; text colors, fonts and a custom background image. All stored locally — no tracking.</p>
+        </div>
+    </div>
+
+    <div class="install">
+        <h2>🚀 Install (developer mode)</h2>
+        <ol>
+            <li>Open <code>chrome://extensions</code></li>
+            <li>Enable <b>Developer mode</b> (top right)</li>
+            <li>Click <b>Load unpacked</b> and select this folder</li>
+            <li>Visit any site — the pill appears at the top. Hover it!</li>
+        </ol>
+    </div>
+
+    <footer>DynaDock · All data stays in your browser — no accounts, no servers, no tracking.</footer>
+
+</body>
+</html>
